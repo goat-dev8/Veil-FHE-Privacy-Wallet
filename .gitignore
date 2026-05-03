@@ -1,0 +1,50 @@
+﻿# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.secret
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Hardhat / Foundry
+cache/
+artifacts/
+typechain-types/
+coverage/
+
+# Release assets (stored as GitHub releases, not in repo)
+veil-extension.zip
+*.zip
+
+# Store marketing assets (large images, generate locally)
+store-assets/*.png
+store-assets/*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.turbo/
+.cache/

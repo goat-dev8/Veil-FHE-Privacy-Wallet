@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" shape-rendering="geometricPrecision">
+  <defs>
+    <!-- Background -->
+    <radialGradient id="bgGrad" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#1C0A40"/>
+      <stop offset="100%" stop-color="#07030E"/>
+    </radialGradient>
+
+    <!-- Shield gradient -->
+    <linearGradient id="shieldG" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="40%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#4527C8"/>
+    </linearGradient>
+
+    <!-- Shield highlight overlay -->
+    <linearGradient id="shieldHL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Iris -->
+    <radialGradient id="irisG" cx="38%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#DDD6FE"/>
+      <stop offset="45%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#3B0764"/>
+    </radialGradient>
+
+    <!-- Veil bar fade -->
+    <linearGradient id="veilFade" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%"   stop-color="#EDE9FE" stop-opacity="0"/>
+      <stop offset="18%"  stop-color="#EDE9FE" stop-opacity="0.95"/>
+      <stop offset="82%"  stop-color="#EDE9FE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#EDE9FE" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ambient inner background glow -->
+    <radialGradient id="ambGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft blur filters -->
+    <filter id="blur3" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="blur5" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="blur8" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+
+    <!-- Clip shield inner area for veil bar -->
+    <clipPath id="innerClip">
+      <path d="M64 30 L83 40 L83 62 Q83 77 64 90 Q45 77 45 62 L45 40 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- BACKGROUND                                              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <rect width="128" height="128" rx="24" fill="url(#bgGrad)"/>
+
+  <!-- Ambient light in center -->
+  <circle cx="64" cy="58" r="44" fill="url(#ambGlow)" filter="url(#blur8)"/>
+
+  <!-- Subtle corner dots -->
+  <circle cx="20" cy="20"  r="1.2" fill="#7C3AED" opacity="0.35"/>
+  <circle cx="108" cy="20" r="0.9" fill="#7C3AED" opacity="0.25"/>
+  <circle cx="108" cy="108" r="1.2" fill="#7C3AED" opacity="0.35"/>
+  <circle cx="20" cy="108" r="0.9" fill="#7C3AED" opacity="0.25"/>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- SHIELD                                                  -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- Outer glow halo (blurred duplicate) -->
+  <path d="M64 17 L95 33 L95 63 Q95 86 64 104 Q33 86 33 63 L33 33 Z"
+    fill="#9333EA" opacity="0.45" filter="url(#blur8)"/>
+
+  <!-- Shield body -->
+  <path d="M64 17 L95 33 L95 63 Q95 86 64 104 Q33 86 33 63 L33 33 Z"
+    fill="url(#shieldG)"/>
+
+  <!-- Shield top highlight bevel -->
+  <path d="M64 17 L95 33 L95 47 L33 47 L33 33 Z"
+    fill="url(#shieldHL)"/>
+
+  <!-- Left edge inner highlight (3D bevel) -->
+  <path d="M64 17 L33 33 L33 50 L36 50 L36 35 L64 21 Z"
+    fill="white" fill-opacity="0.09"/>
+
+  <!-- Shield stroke border -->
+  <path d="M64 17 L95 33 L95 63 Q95 86 64 104 Q33 86 33 63 L33 33 Z"
+    fill="none" stroke="#DDD6FE" stroke-width="1" stroke-opacity="0.22"/>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- SHIELD INNER DARK AREA                                  -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <path d="M64 30 L83 40 L83 62 Q83 77 64 90 Q45 77 45 62 L45 40 Z"
+    fill="#09031C" fill-opacity="0.88"/>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- EYE                                                     -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- Eye glow under -->
+  <circle cx="64" cy="61" r="15" fill="#9333EA" opacity="0.3" filter="url(#blur5)"/>
+
+  <!-- Eye almond — upper arc -->
+  <path d="M47 61 Q64 47 81 61"
+    fill="none" stroke="#C084FC" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Eye almond — lower arc -->
+  <path d="M47 61 Q64 75 81 61"
+    fill="none" stroke="#C084FC" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Eye almond fill tint -->
+  <path d="M47 61 Q64 47 81 61 Q64 75 47 61 Z"
+    fill="#9333EA" fill-opacity="0.10"/>
+
+  <!-- ── Iris ── -->
+  <!-- Outer dark ring -->
+  <circle cx="64" cy="61" r="11" fill="#0C0322"/>
+
+  <!-- Iris ring border -->
+  <circle cx="64" cy="61" r="11" fill="none" stroke="#A855F7" stroke-width="2.2"/>
+
+  <!-- Iris fill gradient -->
+  <circle cx="64" cy="61" r="8.5" fill="url(#irisG)"/>
+
+  <!-- Iris inner shimmer -->
+  <circle cx="64" cy="61" r="5.5" fill="#7C3AED" opacity="0.55" filter="url(#blur3)"/>
+
+  <!-- ── Pupil ── -->
+  <circle cx="64" cy="61" r="4"   fill="#120330"/>
+  <circle cx="64" cy="61" r="2.8" fill="#F5F3FF" fill-opacity="0.92"/>
+
+  <!-- Pupil specular highlight -->
+  <circle cx="67.5" cy="58.5" r="1.5" fill="white" fill-opacity="0.88"/>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- THE VEIL — horizontal shimmer bar across the iris       -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <rect x="44" y="59.5" width="40" height="3" rx="1.5"
+    fill="url(#veilFade)" clip-path="url(#innerClip)"/>
+
+  <!-- Veil shimmer dots along bar -->
+  <circle cx="53" cy="61" r="0.8" fill="white" fill-opacity="0.45" clip-path="url(#innerClip)"/>
+  <circle cx="64" cy="61" r="0.8" fill="white" fill-opacity="0.45" clip-path="url(#innerClip)"/>
+  <circle cx="75" cy="61" r="0.8" fill="white" fill-opacity="0.45" clip-path="url(#innerClip)"/>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "network": "base-sepolia",
+  "chainId": 84532,
+  "deployer": "0x2301CD93feC8249219b4b661b4bc81889b494De6",
+  "shieldedETH": "0x13739cCd234A901060453d7b86C1BCc245B40428",
+  "shieldedUSDC": "0x2792563D003faBEecfbac8c32c9baA7705030C26",
+  "veilPool": "0x298d1279873B60543C6726c15BACD9F4ACeC1c49",
+  "stealthAnnouncer": "0x67Bd74B10FB700d81546721612ddf9b8b9c3c286",
+  "veilRegistry": "0x1bc67523a6eB6048352454ca049cd5bfF576e1E1",
+  "deployedAt": "2026-05-02T19:02:58.468Z"
+}

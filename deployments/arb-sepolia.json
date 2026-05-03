@@ -1,0 +1,11 @@
+{
+  "network": "arb-sepolia",
+  "chainId": 421614,
+  "deployer": "0x2301CD93feC8249219b4b661b4bc81889b494De6",
+  "shieldedETH": "0x67Bd74B10FB700d81546721612ddf9b8b9c3c286",
+  "shieldedUSDC": "0x1bc67523a6eB6048352454ca049cd5bfF576e1E1",
+  "veilPool": "0x12AC68ED62B2028D23A8E55B3D4d555dB492C668",
+  "stealthAnnouncer": "0x548D421F18A871cC78De8121474E6577Fa69fd86",
+  "veilRegistry": "0xee6bd31483a0A263c530c87076C15526A92f954D",
+  "deployedAt": "2026-05-02T19:01:16.413Z"
+}
